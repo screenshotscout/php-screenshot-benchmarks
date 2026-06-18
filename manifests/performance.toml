@@ -1,0 +1,17 @@
+[performance]
+url = "https://screenshotscout.com/"
+# Used only when running: php benchmark/performance/run.php --kind selector
+selector = "#pricing"
+runs = 20
+warmups = 2
+viewport_width = 1920
+viewport_height = 1080
+timeout_seconds = 120
+
+tools = [
+  "browsershot",
+  "php_webdriver",
+  "chrome_php",
+  "screenshot_scout",
+]
+

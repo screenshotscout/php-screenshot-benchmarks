@@ -1,0 +1,36 @@
+{
+  "name": "screenshotscout/php-screenshot-benchmarks",
+  "description": "Companion examples and benchmarks for taking website screenshots in PHP.",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.2",
+    "ext-curl": "*",
+    "ext-fileinfo": "*",
+    "ext-json": "*",
+    "ext-sockets": "*",
+    "ext-zip": "*",
+    "chrome-php/chrome": "^1.15",
+    "php-webdriver/webdriver": "^1.16",
+    "sapistudio/seleniumstealth": "^1.0.3",
+    "spatie/browsershot": "^5.4",
+    "symfony/process": "^6.4 || ^7.0 || ^8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "ScreenshotBenchmarks\\": "src/"
+    }
+  },
+  "scripts": {
+    "benchmark": "php benchmark/run.php",
+    "benchmark:performance": "php benchmark/performance/run.php",
+    "benchmark:reliability": "php benchmark/reliability/run.php",
+    "ubol:smoke": "php benchmark/ubol/smoke.php"
+  },
+  "config": {
+    "sort-packages": true,
+    "platform": {
+      "php": "8.2.0"
+    }
+  }
+}

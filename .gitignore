@@ -1,0 +1,9 @@
+.cache/
+node_modules/
+vendor/
+runs/
+*.png
+*.log
+.env
+.env.*
+php-screenshot-benchmarks.tar
