@@ -4,7 +4,7 @@ Run all commands below from the `php-screenshot-benchmarks/` project root unless
 
 ## Install
 
-Use PHP 8.2 or newer, Composer, Node.js 22 or newer, and npm.
+Use PHP 8.2 or newer, Composer, Node.js 22.12 or newer, and npm.
 
 ```bash
 composer install
@@ -12,7 +12,7 @@ npm ci
 npm run setup-browsers
 ```
 
-`npm run setup-browsers` downloads a pinned local Chrome for Testing/ChromeDriver pair into `.cache/browsers/`. The PHP adapters read `.cache/browsers/paths.json`.
+`npm run setup-browsers` downloads the current stable Chrome for Testing and matching ChromeDriver into `.cache/browsers/`. The PHP adapters read `.cache/browsers/paths.json`.
 
 Local Chromium tools use shared automation/stability flags to avoid first-run setup and suppress successful Chrome/ChromeDriver console noise. Failed captures still print error details.
 

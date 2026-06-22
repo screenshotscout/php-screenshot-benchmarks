@@ -9,7 +9,7 @@ The project has two parts:
 
 ## Setup
 
-Install PHP 8.2 or newer, Composer, Node.js 22 or newer, and npm.
+Install PHP 8.2 or newer, Composer, Node.js 22.12 or newer, and npm.
 
 ```bash
 composer install
@@ -17,7 +17,7 @@ npm ci
 npm run setup-browsers
 ```
 
-The browser setup command downloads Chrome for Testing and ChromeDriver into `.cache/browsers/` and writes `.cache/browsers/paths.json`. Local benchmark tools use those project-local binaries rather than whatever Chrome happens to be installed on the machine.
+The browser setup command downloads the current stable Chrome for Testing and matching ChromeDriver into `.cache/browsers/` and writes `.cache/browsers/paths.json`. Local benchmark tools use those project-local binaries rather than whatever Chrome happens to be installed on the machine.
 
 Local Chromium tools use shared automation/stability launch flags to avoid first-run setup and suppress successful Chrome/ChromeDriver console noise. Failed captures still print error details.
 
@@ -93,6 +93,7 @@ runs/<timestamp>/
   results/
     performance_raw.csv
     performance_summary.csv
+    run_metadata.json
     reliability_raw.csv
     reliability_summary.csv  # after manual grading and summarization
 ```
